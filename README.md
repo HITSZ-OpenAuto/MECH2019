@@ -1,8 +1,6 @@
 # MECH2019 - 设计与制造 A
 <!-- TOML-META: repo_type="normal" -->
 
-设计与制造 A 课程资料。
-
 ## 授课教师
 
 <!-- TOML-LECTURERS: part="items" -->
